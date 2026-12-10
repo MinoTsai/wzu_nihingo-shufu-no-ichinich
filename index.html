@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>主婦の一日｜紙本講義補充</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fffdf9;
+      --ink: #272320;
+      --accent: #494674;
+      --grammar: #eae7f8;
+      --rose: #f8e1e4;
+      --line: #ded7ce;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f5efe7;
+      color: var(--ink);
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 42rem;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 1.5rem clamp(1rem, 5vw, 2rem) 3rem;
+      background: var(--paper);
+    }
+
+    header {
+      padding-inline-start: 1rem;
+      border-inline-start: .35rem solid var(--accent);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 7vw, 2.5rem);
+      line-height: 1.2;
+    }
+
+    header p { margin: .35rem 0 0; }
+
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      margin: 1.25rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--accent);
+      font-weight: 700;
+      text-underline-offset: .25em;
+    }
+
+    h2 {
+      margin: 0 0 .9rem;
+      padding: .45rem .75rem;
+      border-inline-start: .25rem solid var(--accent);
+      border-radius: .25rem;
+      background: #f3eae1;
+      font-size: 1.25rem;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      margin: 0 0 1rem;
+      font-size: .875rem;
+    }
+
+    mark {
+      padding: .07em .16em;
+      border-radius: .24em;
+      background: var(--grammar);
+      color: #38345e;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .legend mark { padding: .2rem .45rem; }
+
+    .point {
+      background: var(--rose);
+      color: #722c40;
+    }
+
+    .reference {
+      margin-inline-start: .1em;
+      font-size: .75em;
+      font-weight: 700;
+    }
+
+    .instructions {
+      padding: .75rem .9rem;
+      border-radius: .5rem;
+      background: #f6f1ea;
+      color: #554c45;
+    }
+
+    .turn {
+      display: grid;
+      grid-template-columns: 2rem minmax(0, 1fr);
+      gap: .65rem;
+      align-items: start;
+      margin-top: 1.2rem;
+    }
+
+    .speaker {
+      border-radius: .35rem;
+      background: #eee6da;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .turn p {
+      margin: 0;
+      font-size: 1.0625rem;
+      line-height: 1.9;
+      line-break: strict;
+    }
+
+    #answers { margin-top: 2rem; }
+
+    summary {
+      min-height: 44px;
+      padding: .6rem .8rem;
+      border-radius: .4rem;
+      background: var(--grammar);
+      color: var(--accent);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .summary-open, details[open] .summary-closed { display: none; }
+    details[open] .summary-open { display: inline; }
+
+    .answers {
+      margin: .45rem 0 0;
+      padding-inline-start: 2.25rem;
+    }
+
+    .answers li {
+      padding: .55rem .45rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 lang="ja">主婦の一日</h1>
+      <p>紙本講義補充</p>
+    </header>
+
+    <nav aria-label="頁面導覽">
+      <a href="#dialogue" lang="ja">会話</a>
+      <a href="#answers">練習解答</a>
+    </nav>
+
+    <section id="dialogue" aria-labelledby="dialogue-heading">
+      <h2 id="dialogue-heading" lang="ja">会話</h2>
+      <p class="legend">
+        <mark>①〜⑥ 對應講義文法</mark>
+        <mark class="point"><span lang="ja">わ</span> 會話重點</mark>
+      </p>
+
+      <p class="instructions" lang="ja">妹がお姉さんと話しています。お姉さんは毎日どんなことをしなければなりませんか。後で文を言いますから、会話の内容と合っているものに○をつけてください。</p>
+
+      <div lang="ja">
+        <div class="turn">
+          <span class="speaker">妹</span>
+          <p>ああ、毎日毎日、実験とレポート。本当に忙しい<mark class="point">わ</mark>。いい<mark class="point">わ</mark>ね。お姉さんはひまで。</p>
+        </div>
+
+        <div class="turn">
+          <span class="speaker">姉</span>
+          <p>とんでもない。主婦もけっこう忙しい<mark>の<span class="reference">②</span></mark>よ。朝は子どもを幼稚園に連れて行か<mark>なければならない<span class="reference">①</span></mark><mark>でしょ<span class="reference">④</span></mark>。その後は、掃除や洗濯をし<mark>なければならない<span class="reference">①</span></mark>。午後は銀行や郵便局へ行か<mark>なければならない<span class="reference">①</span></mark><mark>し<span class="reference">③</span></mark>、夕方は買い物や夕食の準備<mark>でしょ<span class="reference">④</span></mark>。犬の散歩にも行か<mark>なければならない<span class="reference">①</span></mark><mark>し<span class="reference">③</span></mark>…。</p>
+        </div>
+
+        <div class="turn">
+          <span class="speaker">妹</span>
+          <p>でも、夜は少し時間がある<mark>でしょ<span class="reference">④</span></mark>。</p>
+        </div>
+
+        <div class="turn">
+          <span class="speaker">姉</span>
+          <p>夜<mark>だって<span class="reference">⑤</span></mark>ごはんを食べ<mark>てから<span class="reference">⑥</span></mark>、台所を片付けて、子どもをおふろに入れ<mark>なければならない<span class="reference">①</span></mark><mark>し<span class="reference">③</span></mark>、洗濯物にアイロンをかけて、それからがやっと自分の時間ね。</p>
+        </div>
+
+        <div class="turn">
+          <span class="speaker">妹</span>
+          <p>ふうん。主婦も大変<mark>なの<span class="reference">②</span></mark>ね。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="answers" aria-labelledby="answers-heading">
+      <h2 id="answers-heading">練習解答</h2>
+      <details>
+        <summary>
+          <span class="summary-closed">查看解答</span>
+          <span class="summary-open">收起解答</span>
+        </summary>
+        <ol class="answers" lang="ja">
+          <li>飲まなければならない</li>
+          <li>なの</li>
+          <li>し、だし</li>
+          <li>でしょう／でしょ</li>
+          <li>だって</li>
+          <li>洗って</li>
+        </ol>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
